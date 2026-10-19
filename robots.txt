@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ackeygraham.github.io/azure-cloud-website/sitemap.xml
+Sitemap: https://www.azure-cloud.uk/sitemap.xml

@@ -24,7 +24,7 @@ Set the notification recipient in the Formspree account associated with the endp
 
 The pages include page-specific titles and descriptions, canonical URLs, social-sharing metadata and structured organization information. `robots.txt` allows crawling and points to the XML sitemap.
 
-After publishing, add the site in [Google Search Console](https://search.google.com/search-console/about), verify ownership, and submit `https://ackeygraham.github.io/azure-cloud-website/sitemap.xml`. Discovery and ranking are not immediate or guaranteed. A custom domain is preferable for a lasting business presence; if one is added, update the canonical URLs, structured data, `robots.txt` and `sitemap.xml` to use it. Add accurate contact/location details and useful, original case studies as the business grows. Never publish a residential address unless you intend it to be public.
+After publishing, add the site in [Google Search Console](https://search.google.com/search-console/about), verify ownership, and submit `https://www.azure-cloud.uk/sitemap.xml`. Discovery and ranking are not immediate or guaranteed. A custom domain is preferable for a lasting business presence; if one is added, update the canonical URLs, structured data, `robots.txt` and `sitemap.xml` to use it. Add accurate contact/location details and useful, original case studies as the business grows. Never publish a residential address unless you intend it to be public.
 
 The YouTube channel is linked from both page footers and listed as an official profile in the homepage organization metadata.
 
