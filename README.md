@@ -20,6 +20,10 @@ The contact page uses Formspree to receive submissions from this static site; no
 
 Set the notification recipient in the Formspree account associated with the endpoint, then submit a test enquiry and confirm it arrives.
 
+## Privacy
+
+The privacy notice describes the contact form and third-party website services, with the supplied privacy contact and one-year enquiry retention period. Ensure enquiries are deleted within that period from the Formspree account, email inbox and any other copies. Review the notice against actual business practices and applicable UK data-protection requirements, and update it whenever those practices change.
+
 ## Search visibility
 
 The pages include page-specific titles and descriptions, canonical URLs, social-sharing metadata and structured organization information. `robots.txt` allows crawling and points to the XML sitemap.
